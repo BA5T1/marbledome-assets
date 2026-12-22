@@ -1,4 +1,18 @@
 {
   "format": 1,
-  "sets": []
+  "sets": [
+    {
+      "id": "winter",
+      "version": 1,
+      "name": "Winter 2026",
+      "banner": "sets/winter-1.webp",
+      "min_build": 38,
+      "levels": [
+        "level_01"
+      ],
+      "zip": "sets/winter-1.zip",
+      "size": 113709,
+      "sha256": "7489ce239f0769adfa91e5b57dad4b99fe34ec55f0898d42ee4ab5a6a8db2d7d"
+    }
+  ]
 }
