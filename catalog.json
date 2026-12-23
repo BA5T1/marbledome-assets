@@ -3,17 +3,33 @@
   "sets": [
     {
       "id": "winter",
-      "version": 4,
+      "version": 5,
       "name": "Winterset 26",
-      "banner": "sets/winter-4.webp",
+      "banner": "sets/winter-5.webp",
       "min_build": 39,
       "levels": [
         "level_01",
         "level_02"
       ],
-      "zip": "sets/winter-4.zip",
-      "size": 147386,
-      "sha256": "07dbf530065687c0eac439aa4c9b3d4842edf0244134a1e0c48b38d9fa0ab086"
+      "zip": "sets/winter-5.zip",
+      "size": 148637,
+      "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
+    }
+  ],
+  "versions": [
+    {
+      "id": "winter",
+      "version": 5,
+      "name": "Winterset 26",
+      "banner": "sets/winter-5.webp",
+      "min_build": 39,
+      "levels": [
+        "level_01",
+        "level_02"
+      ],
+      "zip": "sets/winter-5.zip",
+      "size": 148637,
+      "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
     }
   ]
 }
