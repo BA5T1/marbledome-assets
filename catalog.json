@@ -3,17 +3,17 @@
   "sets": [
     {
       "id": "winter",
-      "version": 3,
+      "version": 4,
       "name": "Winterset 26",
-      "banner": "sets/winter-3.webp",
+      "banner": "sets/winter-4.webp",
       "min_build": 39,
       "levels": [
         "level_01",
         "level_02"
       ],
-      "zip": "sets/winter-3.zip",
-      "size": 147385,
-      "sha256": "4bf712b4a5f7953ab58901ce8981bee8d1df27724bc8c9ea0da4f60502709119"
+      "zip": "sets/winter-4.zip",
+      "size": 147386,
+      "sha256": "07dbf530065687c0eac439aa4c9b3d4842edf0244134a1e0c48b38d9fa0ab086"
     }
   ]
 }
