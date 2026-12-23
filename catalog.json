@@ -3,16 +3,16 @@
   "sets": [
     {
       "id": "winter",
-      "version": 1,
-      "name": "Winter 2026",
-      "banner": "sets/winter-1.webp",
+      "version": 2,
+      "name": "Winterset 26",
+      "banner": "sets/winter-2.webp",
       "min_build": 38,
       "levels": [
         "level_01"
       ],
-      "zip": "sets/winter-1.zip",
-      "size": 113709,
-      "sha256": "7489ce239f0769adfa91e5b57dad4b99fe34ec55f0898d42ee4ab5a6a8db2d7d"
+      "zip": "sets/winter-2.zip",
+      "size": 112172,
+      "sha256": "d01db7f3b1a6034f9d6bb1f24de47d8c321450489d27a78b9233bc31b21c9bd0"
     }
   ]
 }
