@@ -19,18 +19,19 @@
   "versions": [
     {
       "id": "winter",
-      "version": 12,
+      "version": 13,
       "name": "Winterset 26",
-      "banner": "sets/winter-12.webp",
+      "banner": "sets/winter-13.webp",
       "min_build": 58,
       "levels": [
         "level_01",
         "level_02",
-        "level_03"
+        "level_03",
+        "level_04"
       ],
-      "zip": "sets/winter-12.zip",
-      "size": 184336,
-      "sha256": "92886af2a251c242997af0edf73aa29ddbcde64a3ebeb49f4ccd69996326ca80"
+      "zip": "sets/winter-13.zip",
+      "size": 208245,
+      "sha256": "65c6bc4bb8ff3129b6000e7b99d20f316f688abb0879a9a8c9d29abeb2407264"
     },
     {
       "id": "winter",
