@@ -19,6 +19,22 @@
   "versions": [
     {
       "id": "winter",
+      "version": 14,
+      "name": "Winterset 26",
+      "banner": "sets/winter-14.webp",
+      "min_build": 61,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04"
+      ],
+      "zip": "sets/winter-14.zip",
+      "size": 209395,
+      "sha256": "1db14e7dad232d5f418131d5230c8251026cff44baf48487140844aa0e183779"
+    },
+    {
+      "id": "winter",
       "version": 13,
       "name": "Winterset 26",
       "banner": "sets/winter-13.webp",
