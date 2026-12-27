@@ -17,26 +17,26 @@
     },
     {
       "id": "forrest",
-      "version": 1,
+      "version": 2,
       "name": "Forrest Set",
-      "banner": "sets/forrest-1.webp",
+      "banner": "sets/forrest-2.webp",
       "cover": "level_03",
       "min_build": 69,
       "levels": [
         "level_01",
+        "level_05",
+        "level_07",
         "level_02",
         "level_03",
-        "level_04",
-        "level_05",
         "level_06",
-        "level_07",
         "level_08",
+        "level_04",
         "level_09",
         "level_10"
       ],
-      "zip": "sets/forrest-1.zip",
-      "size": 683803,
-      "sha256": "dd2e8bac9b624a7cff1a80feeed02e0f513dc1bc115169292695e113f6f161b9"
+      "zip": "sets/forrest-2.zip",
+      "size": 685830,
+      "sha256": "bcd871b714d69261752c19e66f64c2a1b01cb88260ce8d84009f87a24cf4545a"
     },
     {
       "id": "desert",
@@ -58,29 +58,6 @@
     }
   ],
   "versions": [
-    {
-      "id": "forrest",
-      "version": 1,
-      "name": "Forrest Set",
-      "banner": "sets/forrest-1.webp",
-      "cover": "level_03",
-      "min_build": 69,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03",
-        "level_04",
-        "level_05",
-        "level_06",
-        "level_07",
-        "level_08",
-        "level_09",
-        "level_10"
-      ],
-      "zip": "sets/forrest-1.zip",
-      "size": 683803,
-      "sha256": "dd2e8bac9b624a7cff1a80feeed02e0f513dc1bc115169292695e113f6f161b9"
-    },
     {
       "id": "desert",
       "version": 1,
@@ -214,6 +191,29 @@
       "zip": "sets/winter-5.zip",
       "size": 148637,
       "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
+    },
+    {
+      "id": "forrest",
+      "version": 2,
+      "name": "Forrest Set",
+      "banner": "sets/forrest-2.webp",
+      "cover": "level_03",
+      "min_build": 69,
+      "levels": [
+        "level_01",
+        "level_05",
+        "level_07",
+        "level_02",
+        "level_03",
+        "level_06",
+        "level_08",
+        "level_04",
+        "level_09",
+        "level_10"
+      ],
+      "zip": "sets/forrest-2.zip",
+      "size": 685830,
+      "sha256": "bcd871b714d69261752c19e66f64c2a1b01cb88260ce8d84009f87a24cf4545a"
     }
   ]
 }
