@@ -19,9 +19,9 @@
   "versions": [
     {
       "id": "winter",
-      "version": 19,
+      "version": 20,
       "name": "Winterset 26",
-      "banner": "sets/winter-19.webp",
+      "banner": "sets/winter-20.webp",
       "cover": "level_03",
       "min_build": 68,
       "levels": [
@@ -29,11 +29,16 @@
         "level_02",
         "level_03",
         "level_04",
-        "level_05"
+        "level_05",
+        "level_06",
+        "level_07",
+        "level_08",
+        "level_09",
+        "level_10"
       ],
-      "zip": "sets/winter-19.zip",
-      "size": 256807,
-      "sha256": "0d7d458f69b0c51e7652aca60b9b9127dcf9d004e9f1020adc30e3ad3c03742e"
+      "zip": "sets/winter-20.zip",
+      "size": 516421,
+      "sha256": "ddd1c4c95f1693af94edca30a2056d6f9de8cc30b39e6248ef97c68067fc0ffb"
     },
     {
       "id": "winter",
