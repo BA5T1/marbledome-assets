@@ -41,10 +41,33 @@
   ],
   "versions": [
     {
+      "id": "forrest",
+      "version": 1,
+      "name": "Forrest Set",
+      "banner": "sets/forrest-1.webp",
+      "cover": "level_03",
+      "min_build": 69,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05",
+        "level_06",
+        "level_07",
+        "level_08",
+        "level_09",
+        "level_10"
+      ],
+      "zip": "sets/forrest-1.zip",
+      "size": 683803,
+      "sha256": "dd2e8bac9b624a7cff1a80feeed02e0f513dc1bc115169292695e113f6f161b9"
+    },
+    {
       "id": "winter",
-      "version": 23,
-      "name": "Winterset 26",
-      "banner": "sets/winter-23.webp",
+      "version": 24,
+      "name": "Winter Set (2026)",
+      "banner": "sets/winter-24.webp",
       "cover": "level_03",
       "min_build": 68,
       "levels": [
@@ -59,9 +82,9 @@
         "level_09",
         "level_10"
       ],
-      "zip": "sets/winter-23.zip",
-      "size": 515410,
-      "sha256": "934980ea1dfe24cb955f9555ca97b8e34199acb6a59fd34b35b72026b0aa13c2"
+      "zip": "sets/winter-24.zip",
+      "size": 515417,
+      "sha256": "13e15ef53b0ccf51190c0e5a9cce4aca311262fc05de6e548bd210c817ee1eea"
     },
     {
       "id": "winter",
@@ -155,29 +178,6 @@
       "zip": "sets/winter-5.zip",
       "size": 148637,
       "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
-    },
-    {
-      "id": "forrest",
-      "version": 1,
-      "name": "Forrest Set",
-      "banner": "sets/forrest-1.webp",
-      "cover": "level_03",
-      "min_build": 69,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03",
-        "level_04",
-        "level_05",
-        "level_06",
-        "level_07",
-        "level_08",
-        "level_09",
-        "level_10"
-      ],
-      "zip": "sets/forrest-1.zip",
-      "size": 683803,
-      "sha256": "dd2e8bac9b624a7cff1a80feeed02e0f513dc1bc115169292695e113f6f161b9"
     }
   ]
 }
