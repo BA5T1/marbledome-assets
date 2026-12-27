@@ -77,10 +77,33 @@
       "sha256": "343f495d9b2d6251abb626226e5d29211b45b3539218ac911e355959f881d30e"
     },
     {
+      "id": "forrest",
+      "version": 3,
+      "name": "Forrest Set",
+      "banner": "sets/forrest-3.webp",
+      "cover": "level_03",
+      "min_build": 69,
+      "levels": [
+        "level_01",
+        "level_05",
+        "level_07",
+        "level_02",
+        "level_03",
+        "level_06",
+        "level_08",
+        "level_04",
+        "level_09",
+        "level_10"
+      ],
+      "zip": "sets/forrest-3.zip",
+      "size": 687068,
+      "sha256": "b4a59916960d72ed3a13925e469b8d12b566ab97019d295b708b15a07c5ef6eb"
+    },
+    {
       "id": "winter",
-      "version": 25,
+      "version": 26,
       "name": "Winter Set",
-      "banner": "sets/winter-25.webp",
+      "banner": "sets/winter-26.webp",
       "cover": "level_03",
       "min_build": 68,
       "levels": [
@@ -95,9 +118,9 @@
         "level_10",
         "level_01"
       ],
-      "zip": "sets/winter-25.zip",
-      "size": 515449,
-      "sha256": "6d4d61792975ac7b6d6376d264d3abaa9760f1092e001fca3cb101418e7d2f65"
+      "zip": "sets/winter-26.zip",
+      "size": 515552,
+      "sha256": "05706ddd86d6c87bb905dae84839f78c90e948bd610c784c4c2062dc1f066ea9"
     },
     {
       "id": "winter",
@@ -191,29 +214,6 @@
       "zip": "sets/winter-5.zip",
       "size": 148637,
       "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
-    },
-    {
-      "id": "forrest",
-      "version": 3,
-      "name": "Forrest Set",
-      "banner": "sets/forrest-3.webp",
-      "cover": "level_03",
-      "min_build": 69,
-      "levels": [
-        "level_01",
-        "level_05",
-        "level_07",
-        "level_02",
-        "level_03",
-        "level_06",
-        "level_08",
-        "level_04",
-        "level_09",
-        "level_10"
-      ],
-      "zip": "sets/forrest-3.zip",
-      "size": 687068,
-      "sha256": "b4a59916960d72ed3a13925e469b8d12b566ab97019d295b708b15a07c5ef6eb"
     }
   ]
 }
