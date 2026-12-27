@@ -14,6 +14,29 @@
       "zip": "sets/winter-5.zip",
       "size": 148637,
       "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
+    },
+    {
+      "id": "forrest",
+      "version": 1,
+      "name": "Forrest Set",
+      "banner": "sets/forrest-1.webp",
+      "cover": "level_03",
+      "min_build": 69,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05",
+        "level_06",
+        "level_07",
+        "level_08",
+        "level_09",
+        "level_10"
+      ],
+      "zip": "sets/forrest-1.zip",
+      "size": 683803,
+      "sha256": "dd2e8bac9b624a7cff1a80feeed02e0f513dc1bc115169292695e113f6f161b9"
     }
   ],
   "versions": [
@@ -132,6 +155,29 @@
       "zip": "sets/winter-5.zip",
       "size": 148637,
       "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
+    },
+    {
+      "id": "forrest",
+      "version": 1,
+      "name": "Forrest Set",
+      "banner": "sets/forrest-1.webp",
+      "cover": "level_03",
+      "min_build": 69,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05",
+        "level_06",
+        "level_07",
+        "level_08",
+        "level_09",
+        "level_10"
+      ],
+      "zip": "sets/forrest-1.zip",
+      "size": 683803,
+      "sha256": "dd2e8bac9b624a7cff1a80feeed02e0f513dc1bc115169292695e113f6f161b9"
     }
   ]
 }
