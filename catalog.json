@@ -40,9 +40,9 @@
     },
     {
       "id": "desert",
-      "version": 9,
+      "version": 10,
       "name": "Desert Set",
-      "banner": "sets/desert-9.webp",
+      "banner": "sets/desert-10.webp",
       "cover": "level_02",
       "min_build": 71,
       "levels": [
@@ -52,9 +52,9 @@
         "level_04",
         "level_05"
       ],
-      "zip": "sets/desert-9.zip",
-      "size": 393865,
-      "sha256": "a296fa15679ee63341e653232ffe6535d8526f5d75b8c8e32284f2490cef7780"
+      "zip": "sets/desert-10.zip",
+      "size": 396641,
+      "sha256": "a8c4c4cf20a891056b985ec945cc29342ee05b26f644e1e2a6185e8acc073dcb"
     }
   ],
   "versions": [
@@ -199,9 +199,9 @@
     },
     {
       "id": "desert",
-      "version": 9,
+      "version": 10,
       "name": "Desert Set",
-      "banner": "sets/desert-9.webp",
+      "banner": "sets/desert-10.webp",
       "cover": "level_02",
       "min_build": 71,
       "levels": [
@@ -211,9 +211,9 @@
         "level_04",
         "level_05"
       ],
-      "zip": "sets/desert-9.zip",
-      "size": 393865,
-      "sha256": "a296fa15679ee63341e653232ffe6535d8526f5d75b8c8e32284f2490cef7780"
+      "zip": "sets/desert-10.zip",
+      "size": 396641,
+      "sha256": "a8c4c4cf20a891056b985ec945cc29342ee05b26f644e1e2a6185e8acc073dcb"
     },
     {
       "id": "desert",
