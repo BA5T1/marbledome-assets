@@ -58,10 +58,10 @@
     },
     {
       "id": "garden",
-      "version": 1,
+      "version": 2,
       "name": "English Garden",
-      "banner": "sets/garden-1.webp",
-      "cover": "level_03",
+      "banner": "sets/garden-2.webp",
+      "cover": "level_04",
       "min_build": 71,
       "levels": [
         "level_01",
@@ -70,9 +70,9 @@
         "level_04",
         "level_05"
       ],
-      "zip": "sets/garden-1.zip",
-      "size": 450659,
-      "sha256": "3f93808aee9491e279a92ad639f7f9eaa8f1eaa1fe2a76eaf911164349e86ebb"
+      "zip": "sets/garden-2.zip",
+      "size": 358447,
+      "sha256": "b7e2ca7d1c7807a5b21a40453ab094c0b5ab04f34feebe361973e73cf8e37d13"
     }
   ],
   "versions": [
@@ -271,10 +271,10 @@
     },
     {
       "id": "garden",
-      "version": 1,
+      "version": 2,
       "name": "English Garden",
-      "banner": "sets/garden-1.webp",
-      "cover": "level_03",
+      "banner": "sets/garden-2.webp",
+      "cover": "level_04",
       "min_build": 71,
       "levels": [
         "level_01",
@@ -283,9 +283,9 @@
         "level_04",
         "level_05"
       ],
-      "zip": "sets/garden-1.zip",
-      "size": 450659,
-      "sha256": "3f93808aee9491e279a92ad639f7f9eaa8f1eaa1fe2a76eaf911164349e86ebb"
+      "zip": "sets/garden-2.zip",
+      "size": 358447,
+      "sha256": "b7e2ca7d1c7807a5b21a40453ab094c0b5ab04f34feebe361973e73cf8e37d13"
     }
   ]
 }
