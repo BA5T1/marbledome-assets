@@ -40,11 +40,11 @@
     },
     {
       "id": "desert",
-      "version": 1,
+      "version": 2,
       "name": "Desert Set",
-      "banner": "sets/desert-1.webp",
+      "banner": "sets/desert-2.webp",
       "cover": "level_02",
-      "min_build": 69,
+      "min_build": 70,
       "levels": [
         "level_01",
         "level_02",
@@ -52,30 +52,12 @@
         "level_04",
         "level_05"
       ],
-      "zip": "sets/desert-1.zip",
-      "size": 383518,
-      "sha256": "343f495d9b2d6251abb626226e5d29211b45b3539218ac911e355959f881d30e"
+      "zip": "sets/desert-2.zip",
+      "size": 385281,
+      "sha256": "cfaf088f035d7ebdbfc02f0ece81252af184a7b37c39e3b932f0f916d581a714"
     }
   ],
   "versions": [
-    {
-      "id": "desert",
-      "version": 1,
-      "name": "Desert Set",
-      "banner": "sets/desert-1.webp",
-      "cover": "level_02",
-      "min_build": 69,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03",
-        "level_04",
-        "level_05"
-      ],
-      "zip": "sets/desert-1.zip",
-      "size": 383518,
-      "sha256": "343f495d9b2d6251abb626226e5d29211b45b3539218ac911e355959f881d30e"
-    },
     {
       "id": "forrest",
       "version": 3,
@@ -214,6 +196,42 @@
       "zip": "sets/winter-5.zip",
       "size": 148637,
       "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
+    },
+    {
+      "id": "desert",
+      "version": 2,
+      "name": "Desert Set",
+      "banner": "sets/desert-2.webp",
+      "cover": "level_02",
+      "min_build": 70,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/desert-2.zip",
+      "size": 385281,
+      "sha256": "cfaf088f035d7ebdbfc02f0ece81252af184a7b37c39e3b932f0f916d581a714"
+    },
+    {
+      "id": "desert",
+      "version": 1,
+      "name": "Desert Set",
+      "banner": "sets/desert-1.webp",
+      "cover": "level_02",
+      "min_build": 69,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/desert-1.zip",
+      "size": 383518,
+      "sha256": "343f495d9b2d6251abb626226e5d29211b45b3539218ac911e355959f881d30e"
     }
   ]
 }
