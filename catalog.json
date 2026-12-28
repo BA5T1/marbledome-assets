@@ -55,6 +55,24 @@
       "zip": "sets/desert-10.zip",
       "size": 396641,
       "sha256": "a8c4c4cf20a891056b985ec945cc29342ee05b26f644e1e2a6185e8acc073dcb"
+    },
+    {
+      "id": "garden",
+      "version": 1,
+      "name": "English Garden",
+      "banner": "sets/garden-1.webp",
+      "cover": "level_03",
+      "min_build": 71,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/garden-1.zip",
+      "size": 450659,
+      "sha256": "3f93808aee9491e279a92ad639f7f9eaa8f1eaa1fe2a76eaf911164349e86ebb"
     }
   ],
   "versions": [
@@ -250,6 +268,24 @@
       "zip": "sets/desert-1.zip",
       "size": 383518,
       "sha256": "343f495d9b2d6251abb626226e5d29211b45b3539218ac911e355959f881d30e"
+    },
+    {
+      "id": "garden",
+      "version": 1,
+      "name": "English Garden",
+      "banner": "sets/garden-1.webp",
+      "cover": "level_03",
+      "min_build": 71,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/garden-1.zip",
+      "size": 450659,
+      "sha256": "3f93808aee9491e279a92ad639f7f9eaa8f1eaa1fe2a76eaf911164349e86ebb"
     }
   ]
 }
