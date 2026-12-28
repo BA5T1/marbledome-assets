@@ -173,9 +173,9 @@
     },
     {
       "id": "winter",
-      "version": 29,
+      "version": 30,
       "name": "Winter Set",
-      "banner": "sets/winter-29.webp",
+      "banner": "sets/winter-30.webp",
       "cover": "level_03",
       "min_build": 72,
       "levels": [
@@ -191,9 +191,9 @@
         "level_10",
         "level_01"
       ],
-      "zip": "sets/winter-29.zip",
-      "size": 574788,
-      "sha256": "66e86aeddc0d4eb94a4cc65b3b5a9b94e87cc835355c1844c3965dcd44844993"
+      "zip": "sets/winter-30.zip",
+      "size": 575149,
+      "sha256": "ccd213817d72ff7d6f737d883027c1f154c2f0e5b42d6103da23b6409ffd1ccb"
     },
     {
       "id": "winter",
