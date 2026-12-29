@@ -17,11 +17,11 @@
     },
     {
       "id": "forrest",
-      "version": 7,
+      "version": 8,
       "name": "Forrest Set",
-      "banner": "sets/forrest-7.webp",
+      "banner": "sets/forrest-8.webp",
       "cover": "level_03",
-      "min_build": 72,
+      "min_build": 77,
       "levels": [
         "level_01",
         "level_05",
@@ -34,9 +34,9 @@
         "level_09",
         "level_10"
       ],
-      "zip": "sets/forrest-7.zip",
-      "size": 680646,
-      "sha256": "b8027aabecbb9e028b49bb4992b0d72b3d356ade5f9330759aaa9bbf3d533a2e"
+      "zip": "sets/forrest-8.zip",
+      "size": 674548,
+      "sha256": "52f79cc14f4ca67730d339dd3105115ad51b6cb21e66cab65056d87977d5c5b4"
     },
     {
       "id": "desert",
@@ -311,6 +311,29 @@
       "zip": "sets/winter-5.zip",
       "size": 148637,
       "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
+    },
+    {
+      "id": "forrest",
+      "version": 8,
+      "name": "Forrest Set",
+      "banner": "sets/forrest-8.webp",
+      "cover": "level_03",
+      "min_build": 77,
+      "levels": [
+        "level_01",
+        "level_05",
+        "level_07",
+        "level_02",
+        "level_03",
+        "level_06",
+        "level_08",
+        "level_04",
+        "level_09",
+        "level_10"
+      ],
+      "zip": "sets/forrest-8.zip",
+      "size": 674548,
+      "sha256": "52f79cc14f4ca67730d339dd3105115ad51b6cb21e66cab65056d87977d5c5b4"
     },
     {
       "id": "forrest",
