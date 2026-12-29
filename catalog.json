@@ -40,11 +40,11 @@
     },
     {
       "id": "desert",
-      "version": 11,
+      "version": 12,
       "name": "Desert Set",
-      "banner": "sets/desert-11.webp",
+      "banner": "sets/desert-12.webp",
       "cover": "level_02",
-      "min_build": 71,
+      "min_build": 80,
       "levels": [
         "level_01",
         "level_02",
@@ -52,9 +52,9 @@
         "level_04",
         "level_05"
       ],
-      "zip": "sets/desert-11.zip",
-      "size": 399491,
-      "sha256": "28ad490d3622cf8a278f7e82e6d498e84f1ff116703720e66e6f8550f7b824a4"
+      "zip": "sets/desert-12.zip",
+      "size": 399779,
+      "sha256": "561c41ab1f3f48ad152c548ebd117c3b6878b972187670d5c7886a276d35c31b"
     },
     {
       "id": "garden",
@@ -111,60 +111,6 @@
       "zip": "sets/garden-2.zip",
       "size": 358447,
       "sha256": "b7e2ca7d1c7807a5b21a40453ab094c0b5ab04f34feebe361973e73cf8e37d13"
-    },
-    {
-      "id": "desert",
-      "version": 11,
-      "name": "Desert Set",
-      "banner": "sets/desert-11.webp",
-      "cover": "level_02",
-      "min_build": 71,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03",
-        "level_04",
-        "level_05"
-      ],
-      "zip": "sets/desert-11.zip",
-      "size": 399491,
-      "sha256": "28ad490d3622cf8a278f7e82e6d498e84f1ff116703720e66e6f8550f7b824a4"
-    },
-    {
-      "id": "desert",
-      "version": 8,
-      "name": "Desert Set",
-      "banner": "sets/desert-8.webp",
-      "cover": "level_02",
-      "min_build": 70,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03",
-        "level_04",
-        "level_05"
-      ],
-      "zip": "sets/desert-8.zip",
-      "size": 390643,
-      "sha256": "03ee78321480ebb74437aebd0fa5bdf5453ee0b76fce8ba651d6ab29e6316590"
-    },
-    {
-      "id": "desert",
-      "version": 1,
-      "name": "Desert Set",
-      "banner": "sets/desert-1.webp",
-      "cover": "level_02",
-      "min_build": 69,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03",
-        "level_04",
-        "level_05"
-      ],
-      "zip": "sets/desert-1.zip",
-      "size": 383518,
-      "sha256": "343f495d9b2d6251abb626226e5d29211b45b3539218ac911e355959f881d30e"
     },
     {
       "id": "winter",
@@ -439,6 +385,78 @@
       "zip": "sets/summer-10.zip",
       "size": 586316,
       "sha256": "9cc84fbd1e26a0fe230e6aca66491023f006a380e90c7ac6b75be9e0e1ea565c"
+    },
+    {
+      "id": "desert",
+      "version": 12,
+      "name": "Desert Set",
+      "banner": "sets/desert-12.webp",
+      "cover": "level_02",
+      "min_build": 80,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/desert-12.zip",
+      "size": 399779,
+      "sha256": "561c41ab1f3f48ad152c548ebd117c3b6878b972187670d5c7886a276d35c31b"
+    },
+    {
+      "id": "desert",
+      "version": 11,
+      "name": "Desert Set",
+      "banner": "sets/desert-11.webp",
+      "cover": "level_02",
+      "min_build": 71,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/desert-11.zip",
+      "size": 399491,
+      "sha256": "28ad490d3622cf8a278f7e82e6d498e84f1ff116703720e66e6f8550f7b824a4"
+    },
+    {
+      "id": "desert",
+      "version": 8,
+      "name": "Desert Set",
+      "banner": "sets/desert-8.webp",
+      "cover": "level_02",
+      "min_build": 70,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/desert-8.zip",
+      "size": 390643,
+      "sha256": "03ee78321480ebb74437aebd0fa5bdf5453ee0b76fce8ba651d6ab29e6316590"
+    },
+    {
+      "id": "desert",
+      "version": 1,
+      "name": "Desert Set",
+      "banner": "sets/desert-1.webp",
+      "cover": "level_02",
+      "min_build": 69,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/desert-1.zip",
+      "size": 383518,
+      "sha256": "343f495d9b2d6251abb626226e5d29211b45b3539218ac911e355959f881d30e"
     }
   ]
 }
