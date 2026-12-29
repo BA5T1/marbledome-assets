@@ -76,9 +76,9 @@
     },
     {
       "id": "summer",
-      "version": 9,
+      "version": 10,
       "name": "Summer Holidays",
-      "banner": "sets/summer-9.webp",
+      "banner": "sets/summer-10.webp",
       "cover": "level_02",
       "min_build": 80,
       "levels": [
@@ -88,9 +88,9 @@
         "level_04",
         "level_05"
       ],
-      "zip": "sets/summer-9.zip",
-      "size": 586314,
-      "sha256": "42a3b5d3fdac9e9ff0a4990ce55aafbdb8267cf3c04ea5e2c1e7539f60057bf7"
+      "zip": "sets/summer-10.zip",
+      "size": 586316,
+      "sha256": "9cc84fbd1e26a0fe230e6aca66491023f006a380e90c7ac6b75be9e0e1ea565c"
     }
   ],
   "versions": [
@@ -424,9 +424,9 @@
     },
     {
       "id": "summer",
-      "version": 9,
+      "version": 10,
       "name": "Summer Holidays",
-      "banner": "sets/summer-9.webp",
+      "banner": "sets/summer-10.webp",
       "cover": "level_02",
       "min_build": 80,
       "levels": [
@@ -436,9 +436,9 @@
         "level_04",
         "level_05"
       ],
-      "zip": "sets/summer-9.zip",
-      "size": 586314,
-      "sha256": "42a3b5d3fdac9e9ff0a4990ce55aafbdb8267cf3c04ea5e2c1e7539f60057bf7"
+      "zip": "sets/summer-10.zip",
+      "size": 586316,
+      "sha256": "9cc84fbd1e26a0fe230e6aca66491023f006a380e90c7ac6b75be9e0e1ea565c"
     }
   ]
 }
