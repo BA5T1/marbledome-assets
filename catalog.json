@@ -58,11 +58,11 @@
     },
     {
       "id": "garden",
-      "version": 2,
+      "version": 3,
       "name": "English Garden",
-      "banner": "sets/garden-2.webp",
+      "banner": "sets/garden-3.webp",
       "cover": "level_04",
-      "min_build": 71,
+      "min_build": 80,
       "levels": [
         "level_01",
         "level_02",
@@ -70,9 +70,9 @@
         "level_04",
         "level_05"
       ],
-      "zip": "sets/garden-2.zip",
-      "size": 358447,
-      "sha256": "b7e2ca7d1c7807a5b21a40453ab094c0b5ab04f34feebe361973e73cf8e37d13"
+      "zip": "sets/garden-3.zip",
+      "size": 362494,
+      "sha256": "e47d5886392233139d06158ae740b6818dbacef0aa294056262d5f6e8c8a04f5"
     },
     {
       "id": "summer",
@@ -94,24 +94,6 @@
     }
   ],
   "versions": [
-    {
-      "id": "garden",
-      "version": 2,
-      "name": "English Garden",
-      "banner": "sets/garden-2.webp",
-      "cover": "level_04",
-      "min_build": 71,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03",
-        "level_04",
-        "level_05"
-      ],
-      "zip": "sets/garden-2.zip",
-      "size": 358447,
-      "sha256": "b7e2ca7d1c7807a5b21a40453ab094c0b5ab04f34feebe361973e73cf8e37d13"
-    },
     {
       "id": "winter",
       "version": 40,
@@ -457,6 +439,42 @@
       "zip": "sets/desert-1.zip",
       "size": 383518,
       "sha256": "343f495d9b2d6251abb626226e5d29211b45b3539218ac911e355959f881d30e"
+    },
+    {
+      "id": "garden",
+      "version": 3,
+      "name": "English Garden",
+      "banner": "sets/garden-3.webp",
+      "cover": "level_04",
+      "min_build": 80,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/garden-3.zip",
+      "size": 362494,
+      "sha256": "e47d5886392233139d06158ae740b6818dbacef0aa294056262d5f6e8c8a04f5"
+    },
+    {
+      "id": "garden",
+      "version": 2,
+      "name": "English Garden",
+      "banner": "sets/garden-2.webp",
+      "cover": "level_04",
+      "min_build": 71,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/garden-2.zip",
+      "size": 358447,
+      "sha256": "b7e2ca7d1c7807a5b21a40453ab094c0b5ab04f34feebe361973e73cf8e37d13"
     }
   ]
 }
