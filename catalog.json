@@ -91,6 +91,25 @@
       "zip": "sets/summer-10.zip",
       "size": 586316,
       "sha256": "9cc84fbd1e26a0fe230e6aca66491023f006a380e90c7ac6b75be9e0e1ea565c"
+    },
+    {
+      "id": "medieval",
+      "version": 1,
+      "name": "Knights & Castles",
+      "banner": "sets/medieval-1.webp",
+      "cover": "level_01",
+      "min_build": 90,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/medieval-1.zip",
+      "size": 856897,
+      "sha256": "fce685e6131857ac64656600c468557e2ff8c2a6ceaa52b4cb2215f5435dd533",
+      "published": "2027-01-01"
     }
   ],
   "versions": [
@@ -540,6 +559,25 @@
       "zip": "sets/desert-1.zip",
       "size": 383518,
       "sha256": "343f495d9b2d6251abb626226e5d29211b45b3539218ac911e355959f881d30e"
+    },
+    {
+      "id": "medieval",
+      "version": 1,
+      "name": "Knights & Castles",
+      "banner": "sets/medieval-1.webp",
+      "cover": "level_01",
+      "min_build": 90,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/medieval-1.zip",
+      "size": 856897,
+      "sha256": "fce685e6131857ac64656600c468557e2ff8c2a6ceaa52b4cb2215f5435dd533",
+      "published": "2027-01-01"
     }
   ]
 }
