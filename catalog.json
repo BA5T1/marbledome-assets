@@ -13,7 +13,8 @@
       ],
       "zip": "sets/winter-5.zip",
       "size": 148637,
-      "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
+      "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d",
+      "published": "2026-12-23"
     },
     {
       "id": "forrest",
@@ -283,194 +284,6 @@
       "sha256": "b4a59916960d72ed3a13925e469b8d12b566ab97019d295b708b15a07c5ef6eb"
     },
     {
-      "id": "winter",
-      "version": 41,
-      "name": "Winter Set",
-      "banner": "sets/winter-41.webp",
-      "cover": "level_03",
-      "min_build": 80,
-      "levels": [
-        "level_03",
-        "level_04",
-        "level_11",
-        "level_06",
-        "level_05",
-        "level_07",
-        "level_08",
-        "level_09",
-        "level_02",
-        "level_10",
-        "level_01"
-      ],
-      "zip": "sets/winter-41.zip",
-      "size": 581055,
-      "sha256": "37568a6a29db01402e4748e11ae5dce739e756ff0afc00b26ca9a7c66d3ae130"
-    },
-    {
-      "id": "winter",
-      "version": 40,
-      "name": "Winter Set",
-      "banner": "sets/winter-40.webp",
-      "cover": "level_03",
-      "min_build": 72,
-      "levels": [
-        "level_03",
-        "level_04",
-        "level_11",
-        "level_06",
-        "level_05",
-        "level_07",
-        "level_08",
-        "level_09",
-        "level_02",
-        "level_10",
-        "level_01"
-      ],
-      "zip": "sets/winter-40.zip",
-      "size": 579446,
-      "sha256": "2a84153971290f53370e6d86ac2b41df6011b8e23529be308194621886256a45"
-    },
-    {
-      "id": "winter",
-      "version": 28,
-      "name": "Winter Set",
-      "banner": "sets/winter-28.webp",
-      "cover": "level_03",
-      "min_build": 71,
-      "levels": [
-        "level_03",
-        "level_04",
-        "level_11",
-        "level_06",
-        "level_05",
-        "level_07",
-        "level_08",
-        "level_09",
-        "level_02",
-        "level_10",
-        "level_01"
-      ],
-      "zip": "sets/winter-28.zip",
-      "size": 574793,
-      "sha256": "ce028645fd149c344f1ab8e84806b943b79714b46d75a169b50ae38df155c19f"
-    },
-    {
-      "id": "winter",
-      "version": 27,
-      "name": "Winter Set",
-      "banner": "sets/winter-27.webp",
-      "cover": "level_03",
-      "min_build": 68,
-      "levels": [
-        "level_03",
-        "level_04",
-        "level_06",
-        "level_05",
-        "level_07",
-        "level_08",
-        "level_09",
-        "level_02",
-        "level_10",
-        "level_01"
-      ],
-      "zip": "sets/winter-27.zip",
-      "size": 515508,
-      "sha256": "a6623b1abae8cfd77ece49ea7174c7e3f51b2872088777606f7b94b76d5928ca"
-    },
-    {
-      "id": "winter",
-      "version": 18,
-      "name": "Winterset 26",
-      "banner": "sets/winter-18.webp",
-      "cover": "level_03",
-      "min_build": 63,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03",
-        "level_04",
-        "level_05"
-      ],
-      "zip": "sets/winter-18.zip",
-      "size": 252318,
-      "sha256": "d4a6665af6ab609b14ab0c65dbdd9e28f76fb9d57c180214e3365117d8560cab"
-    },
-    {
-      "id": "winter",
-      "version": 15,
-      "name": "Winterset 26",
-      "banner": "sets/winter-15.webp",
-      "min_build": 61,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03",
-        "level_04"
-      ],
-      "zip": "sets/winter-15.zip",
-      "size": 211868,
-      "sha256": "2fde79a7974e2d552aa36ee3097f697a8bf2d16bee6aaa13c3d5c9ba8ce0d724"
-    },
-    {
-      "id": "winter",
-      "version": 13,
-      "name": "Winterset 26",
-      "banner": "sets/winter-13.webp",
-      "min_build": 58,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03",
-        "level_04"
-      ],
-      "zip": "sets/winter-13.zip",
-      "size": 208245,
-      "sha256": "65c6bc4bb8ff3129b6000e7b99d20f316f688abb0879a9a8c9d29abeb2407264"
-    },
-    {
-      "id": "winter",
-      "version": 9,
-      "name": "Winterset 26",
-      "banner": "sets/winter-9.webp",
-      "min_build": 43,
-      "levels": [
-        "level_01",
-        "level_02",
-        "level_03"
-      ],
-      "zip": "sets/winter-9.zip",
-      "size": 215783,
-      "sha256": "4b0e1af63e2ae4ff578a16ee5626f6a4b2c5e6d532a501757af638231dba1d29"
-    },
-    {
-      "id": "winter",
-      "version": 6,
-      "name": "Winterset 26",
-      "banner": "sets/winter-6.webp",
-      "min_build": 42,
-      "levels": [
-        "level_01",
-        "level_02"
-      ],
-      "zip": "sets/winter-6.zip",
-      "size": 147444,
-      "sha256": "bee43b2d5f66e7fb3ae7007b5af2772950fb5a36f202903673626666adc86825"
-    },
-    {
-      "id": "winter",
-      "version": 5,
-      "name": "Winterset 26",
-      "banner": "sets/winter-5.webp",
-      "min_build": 39,
-      "levels": [
-        "level_01",
-        "level_02"
-      ],
-      "zip": "sets/winter-5.zip",
-      "size": 148637,
-      "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d"
-    },
-    {
       "id": "desert",
       "version": 15,
       "name": "Desert Set",
@@ -578,6 +391,229 @@
       "size": 856897,
       "sha256": "fce685e6131857ac64656600c468557e2ff8c2a6ceaa52b4cb2215f5435dd533",
       "published": "2027-01-01"
+    },
+    {
+      "id": "winter",
+      "version": 42,
+      "name": "Winter Set",
+      "banner": "sets/winter-42.webp",
+      "cover": "level_11",
+      "min_build": 92,
+      "levels": [
+        "level_03",
+        "level_04",
+        "level_11",
+        "level_06",
+        "level_05",
+        "level_07",
+        "level_08",
+        "level_09",
+        "level_02",
+        "level_10",
+        "level_01"
+      ],
+      "published": "2026-12-23",
+      "zip": "sets/winter-42.zip",
+      "size": 961244,
+      "sha256": "fc237d3769b98a80f8cf84f81830b4a4f7c166b63c6d27aa39b0f10273d6c5bc"
+    },
+    {
+      "id": "winter",
+      "version": 41,
+      "name": "Winter Set",
+      "banner": "sets/winter-41.webp",
+      "cover": "level_03",
+      "min_build": 80,
+      "levels": [
+        "level_03",
+        "level_04",
+        "level_11",
+        "level_06",
+        "level_05",
+        "level_07",
+        "level_08",
+        "level_09",
+        "level_02",
+        "level_10",
+        "level_01"
+      ],
+      "zip": "sets/winter-41.zip",
+      "size": 581055,
+      "sha256": "37568a6a29db01402e4748e11ae5dce739e756ff0afc00b26ca9a7c66d3ae130",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "winter",
+      "version": 40,
+      "name": "Winter Set",
+      "banner": "sets/winter-40.webp",
+      "cover": "level_03",
+      "min_build": 72,
+      "levels": [
+        "level_03",
+        "level_04",
+        "level_11",
+        "level_06",
+        "level_05",
+        "level_07",
+        "level_08",
+        "level_09",
+        "level_02",
+        "level_10",
+        "level_01"
+      ],
+      "zip": "sets/winter-40.zip",
+      "size": 579446,
+      "sha256": "2a84153971290f53370e6d86ac2b41df6011b8e23529be308194621886256a45",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "winter",
+      "version": 28,
+      "name": "Winter Set",
+      "banner": "sets/winter-28.webp",
+      "cover": "level_03",
+      "min_build": 71,
+      "levels": [
+        "level_03",
+        "level_04",
+        "level_11",
+        "level_06",
+        "level_05",
+        "level_07",
+        "level_08",
+        "level_09",
+        "level_02",
+        "level_10",
+        "level_01"
+      ],
+      "zip": "sets/winter-28.zip",
+      "size": 574793,
+      "sha256": "ce028645fd149c344f1ab8e84806b943b79714b46d75a169b50ae38df155c19f",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "winter",
+      "version": 27,
+      "name": "Winter Set",
+      "banner": "sets/winter-27.webp",
+      "cover": "level_03",
+      "min_build": 68,
+      "levels": [
+        "level_03",
+        "level_04",
+        "level_06",
+        "level_05",
+        "level_07",
+        "level_08",
+        "level_09",
+        "level_02",
+        "level_10",
+        "level_01"
+      ],
+      "zip": "sets/winter-27.zip",
+      "size": 515508,
+      "sha256": "a6623b1abae8cfd77ece49ea7174c7e3f51b2872088777606f7b94b76d5928ca",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "winter",
+      "version": 18,
+      "name": "Winterset 26",
+      "banner": "sets/winter-18.webp",
+      "cover": "level_03",
+      "min_build": 63,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05"
+      ],
+      "zip": "sets/winter-18.zip",
+      "size": 252318,
+      "sha256": "d4a6665af6ab609b14ab0c65dbdd9e28f76fb9d57c180214e3365117d8560cab",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "winter",
+      "version": 15,
+      "name": "Winterset 26",
+      "banner": "sets/winter-15.webp",
+      "min_build": 61,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04"
+      ],
+      "zip": "sets/winter-15.zip",
+      "size": 211868,
+      "sha256": "2fde79a7974e2d552aa36ee3097f697a8bf2d16bee6aaa13c3d5c9ba8ce0d724",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "winter",
+      "version": 13,
+      "name": "Winterset 26",
+      "banner": "sets/winter-13.webp",
+      "min_build": 58,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04"
+      ],
+      "zip": "sets/winter-13.zip",
+      "size": 208245,
+      "sha256": "65c6bc4bb8ff3129b6000e7b99d20f316f688abb0879a9a8c9d29abeb2407264",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "winter",
+      "version": 9,
+      "name": "Winterset 26",
+      "banner": "sets/winter-9.webp",
+      "min_build": 43,
+      "levels": [
+        "level_01",
+        "level_02",
+        "level_03"
+      ],
+      "zip": "sets/winter-9.zip",
+      "size": 215783,
+      "sha256": "4b0e1af63e2ae4ff578a16ee5626f6a4b2c5e6d532a501757af638231dba1d29",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "winter",
+      "version": 6,
+      "name": "Winterset 26",
+      "banner": "sets/winter-6.webp",
+      "min_build": 42,
+      "levels": [
+        "level_01",
+        "level_02"
+      ],
+      "zip": "sets/winter-6.zip",
+      "size": 147444,
+      "sha256": "bee43b2d5f66e7fb3ae7007b5af2772950fb5a36f202903673626666adc86825",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "winter",
+      "version": 5,
+      "name": "Winterset 26",
+      "banner": "sets/winter-5.webp",
+      "min_build": 39,
+      "levels": [
+        "level_01",
+        "level_02"
+      ],
+      "zip": "sets/winter-5.zip",
+      "size": 148637,
+      "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d",
+      "published": "2026-12-23"
     }
   ]
 }
