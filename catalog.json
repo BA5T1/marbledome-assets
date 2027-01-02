@@ -111,6 +111,21 @@
       "size": 856897,
       "sha256": "fce685e6131857ac64656600c468557e2ff8c2a6ceaa52b4cb2215f5435dd533",
       "published": "2027-01-01"
+    },
+    {
+      "id": "lava",
+      "version": 1,
+      "name": "Lava Flow",
+      "banner": "sets/lava-1.webp",
+      "cover": "level_01",
+      "min_build": 92,
+      "levels": [
+        "level_01"
+      ],
+      "zip": "sets/lava-1.zip",
+      "size": 465022,
+      "sha256": "47acabc781daa33016724f930ebcb62114205c01adf0d3d7a44cc77de47bf0ee",
+      "published": "2027-01-02"
     }
   ],
   "versions": [
@@ -614,6 +629,21 @@
       "size": 148637,
       "sha256": "85daab2f3f34fd59deadefd42e1186ea9ce7fc59e3b93dd34424ab54a836267d",
       "published": "2026-12-23"
+    },
+    {
+      "id": "lava",
+      "version": 1,
+      "name": "Lava Flow",
+      "banner": "sets/lava-1.webp",
+      "cover": "level_01",
+      "min_build": 92,
+      "levels": [
+        "level_01"
+      ],
+      "zip": "sets/lava-1.zip",
+      "size": 465022,
+      "sha256": "47acabc781daa33016724f930ebcb62114205c01adf0d3d7a44cc77de47bf0ee",
+      "published": "2027-01-02"
     }
   ]
 }
