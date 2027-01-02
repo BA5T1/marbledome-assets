@@ -648,7 +648,15 @@
   ],
   "app": {
     "android": {
-      "url": "https://www.dropbox.com/scl/fi/ep1yiuj7aog1zu4hgtqns/MarbleDome.apk?rlkey=4kzqutcnqu80cw8ad0kz72dyd&st=1t0ifucc&dl=1"
+      "url": "https://www.dropbox.com/scl/fi/ep1yiuj7aog1zu4hgtqns/MarbleDome.apk?rlkey=4kzqutcnqu80cw8ad0kz72dyd&st=1t0ifucc&dl=1",
+      "build": 93,
+      "version": "0.2.1",
+      "from": 1798892156
+    },
+    "ios": {
+      "build": 93,
+      "version": "0.2.1",
+      "from": 1798892156
     }
   }
 }
