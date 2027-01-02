@@ -645,5 +645,10 @@
       "size": 464904,
       "sha256": "ab508c64095026c161f14f106e2e6ef9e95fb7761f978af0150bed120a6714a2"
     }
-  ]
+  ],
+  "app": {
+    "android": {
+      "url": "https://www.dropbox.com/scl/fi/ep1yiuj7aog1zu4hgtqns/MarbleDome.apk?rlkey=4kzqutcnqu80cw8ad0kz72dyd&st=1t0ifucc&dl=1"
+    }
+  }
 }
