@@ -114,18 +114,18 @@
     },
     {
       "id": "lava",
-      "version": 2,
+      "version": 3,
       "name": "Lava Flow",
-      "banner": "sets/lava-2.webp",
+      "banner": "sets/lava-3.webp",
       "cover": "level_01",
       "min_build": 92,
       "levels": [
         "level_01"
       ],
       "published": "2027-01-02",
-      "zip": "sets/lava-2.zip",
+      "zip": "sets/lava-3.zip",
       "size": 464904,
-      "sha256": "ab508c64095026c161f14f106e2e6ef9e95fb7761f978af0150bed120a6714a2"
+      "sha256": "86c02ea1f5e067cb69a00ef022c440aff954918f166efbcdd3479e4fceb0e3d3"
     }
   ],
   "versions": [
@@ -632,18 +632,18 @@
     },
     {
       "id": "lava",
-      "version": 2,
+      "version": 3,
       "name": "Lava Flow",
-      "banner": "sets/lava-2.webp",
+      "banner": "sets/lava-3.webp",
       "cover": "level_01",
       "min_build": 92,
       "levels": [
         "level_01"
       ],
       "published": "2027-01-02",
-      "zip": "sets/lava-2.zip",
+      "zip": "sets/lava-3.zip",
       "size": 464904,
-      "sha256": "ab508c64095026c161f14f106e2e6ef9e95fb7761f978af0150bed120a6714a2"
+      "sha256": "86c02ea1f5e067cb69a00ef022c440aff954918f166efbcdd3479e4fceb0e3d3"
     }
   ],
   "app": {
